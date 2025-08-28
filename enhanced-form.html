@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<head>
+  <h1>
+   Your Trusted Online Pharmacy  Medicines Delivered to Your Doorstep
+  </h1>
+ <body>
+  Search, order, and receive your medications safely and conveniently. Licensed pharmacists available for consultation
+  <ol type="1">
+    <li>antipyretics</li>
+    <li>Antibiotics</li>
+    <li>antihypertensives</li>
+    <li>antidiabetics</li>
+    <li>multivitamines</li>
+    <li>antocoagulants</li>
+    <li>headache medications</li>
+  </ol>
+  <ol>
+    <li>
+      <img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?q=80&w=1540&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="the combo" width="400" height="300">
+    </li>
+    <li>
+      <img src="https://images.unsplash.com/photo-1628771065518-0d82f1938462?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="combo2" width="300" height="200">        </li>
+  </ol>
+ </body>
+  <body>
+    <h2>How to Order Medicines</h2>
+    <ol>
+        <li>Search or browse for your medicine.</li>
+        <li>Add items to your cart.</li>
+        <li>Upload prescription if required.</li>
+        <li>Enter delivery details.</li>
+        <li>Confirm and pay.</li>
+      </ol>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>medication name</th>
+          <th>description</th>
+          <th>price</th>
+          <th>stoke</th>
+          <th>prescription requirment</th>
+          <th>action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>paracetamole</td>
+          <td>relive the headach and fever</td>
+          <td>$2.50</td>
+          <td>in stock</td>
+          <td>no</td>
+          <td><button>add to cart</button></td>
+        </tr>
+         <tr>
+      <td>Amoxicillin 500mg</td>
+      <td>Antibiotic for bacterial infections</td>
+      <td>$5.00 / pack</td>
+      <td>In Stock</td>
+      <td>Yes</td>
+      <td><button>Add to Cart</button></td>
+    </tr>
+    <tr>
+      <td>Metformin 850mg</td>
+      <td>For type 2 diabetes management</td>
+      <td>$7.50 / box</td>
+      <td>Low Stock</td>
+      <td>Yes</td>
+      <td><button>Add to Cart</button></td>
+    </tr>
+    <tr>
+      <td>ginsomin 1000mg</td>
+      <td>Immune system booster</td>
+      <td>$3.00 / strip</td>
+      <td>In Stock</td>
+      <td>No</td>
+      <td><button>Add to Cart</button></td>
+    </tr>
+      </tbody>
+    </table>
+    <h2>Order Form</h2>
+      <form>
+        <fieldset>
+          <legend>Customer Information</legend>
+          <label for="fname">Full Name:</label>
+          <input type="text" id="fname" name="fname" placeholder="bethelhem yalew" required minlength="6"><br><br>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required autocomplete="email"><br><br>
+
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone" placeholder="0904830333"pattern="[0-9]{10}"><br>
+
+          <label for="address">Delivery Address:</label>
+          <textarea id="address" name="address" required></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Order Details</legend>
+          <label for="medicine">Select Medicine:</label>
+          <select id="medicine" name="medicine" required>
+            <option value="">--Choose Medicine--</option>
+            <option>Paracetamol</option>
+            <option>Amoxicillin</option>
+            <option>Metformin</option>
+            <option>Vitamin C</option>
+          </select><br><br>
+
+          <label for="quantity">Quantity:</label>
+          <input type="number" id="quantity" name="quantity" min="1" max="10" required><br><br>
+
+          <label for="prescription">Upload Prescription (if required):</label>
+          <input type="file" id="prescription" name="prescription" accept=".jpg,.png,.pdf"><br><br>
+
+          <p>Delivery Option:</p>
+          <input type="radio" id="standard" name="delivery" value="Standard" required>
+          <label for="standard">Standard</label>
+          <input type="radio" id="express" name="delivery" value="Express">
+          <label for="express">Express</label><br><br>
+
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I agree to the terms and conditions</label><br><br>
+        </fieldset>
+
+        <button type="submit">Submit Order</button>
+        <button type="reset">Reset</button>
+        <p id="success-message">✅ Submission successful!</p>
+
+  <script>
+    // Get form and success message
+    const form = document.getElementById("myForm");
+    const successMessage = document.getElementById("success-message");
+
+    // When the form is submitted
+    form.addEventListener("submit", function(event) {
+      event.preventDefault(); // stop page from refreshing
+      successMessage.style.display = "block"; // show success message
+    });
+  </script>
+
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Online Pharmacy Prototype</p>
+  </footer>
+</body>
+</html>
+    
+  </body>
+</head>
